@@ -6,7 +6,7 @@ FROM t1
 INNER JOIN t2
 ON t1.id=t2.id;
 ```
-Pay attention to lock table memory issue: `ERROR 1206 (HY000): The total number of locks exceeds the lock table size`. To solve this issue:
+Pay attention to lock table memory issue: `Error code 1206: The number of locks exceeds the lock table size`. To solve this issue:
 
 1. Insert/adjust `innodb_buffer_pool_size=256MB` in `etc/mysql/my.cnf`, and restart servers
 1. Lock table during the query
