@@ -32,3 +32,10 @@ mysql -h localhost -u <user> -p<pswd> -N information_schema -e "select table_nam
 ```bash 
 cat tables.txt | xargs -I"{}" mysql <db_name> -e "DROP TABLE {}
 ```
+
+## Uncheck foreign key constraints  
+```sql
+SET FOREIGN_KEY_CHECKS=0;
+...
+SET FOREIGN_KEY_CHECKS=1;
+```
