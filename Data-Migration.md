@@ -23,7 +23,7 @@ UNLOCK TABLES;
 
 
 # Drop Table By Prefix
-![stackoverflow](http://stackoverflow.com/questions/5268936/mysqldump-only-tables-with-certain-prefix-mysqldump-wildcards)
+[stackoverflow](http://stackoverflow.com/questions/5268936/mysqldump-only-tables-with-certain-prefix-mysqldump-wildcards)
 
 ```bash
 mysql -h localhost -u <user> -p<pswd> -N information_schema -e "select table_name from tables where table_schema = '<db_name>' and table_name like '<table_prefix>_%';" > tables.txt 
