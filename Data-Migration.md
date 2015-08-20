@@ -1,9 +1,14 @@
-# Backup
+# Dump
+## Dump
 ```bash
 # table
 mysqldump --defaults-file=~/.<name>.cnf <db_name> <table1> <table2> ... > ~/sql-backup.sql
 # entire 
 mysqldump --defaults-file=~/.<name>.cnf --single-transaction <db_name> | gzip > "$file"
+```
+## Load Dump
+```
+mysql -u <user> -p<pswd> <db_name> < path/to/sql-backup.sql
 ```
 
 # Bulk Insert
