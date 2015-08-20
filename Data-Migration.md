@@ -7,7 +7,7 @@ mysqldump --defaults-file=~/.<name>.cnf <db_name> <table1> <table2> ... > ~/sql-
 mysqldump --defaults-file=~/.<name>.cnf --single-transaction <db_name> | gzip > "$file"
 ```
 ## Load Dump
-```
+```bash
 mysql -u <user> -p<pswd> <db_name> < path/to/sql-backup.sql
 ```
 
