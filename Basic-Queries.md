@@ -21,5 +21,9 @@ WHERE some_column=some_value;
 DELETE FROM table_name
 WHERE condition
 ```
-
+## Join
+Find null
+```sql
+SELECT t1.id FROM <table_name> t1 LEFT OUTER JOIN <table_name> t2 ON t1.id = t2.<fk>_id WHERE t2.<fk>_id IS NULL;
+```
 # Schema
