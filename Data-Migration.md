@@ -11,6 +11,15 @@ mysqldump --defaults-file=~/.<name>.cnf --single-transaction <db_name> | gzip > 
 mysql -u <user> -p<pswd> <db_name> < path/to/sql-backup.sql
 ```
 
+## Dump to Files
+```sql
+SELECT <col>
+FROM <table>
+WHERE id=<id>
+INTO OUTFILE '<file_path>'
+LINES TERMINATED BY '\n';
+```
+
 # Bulk Insert
 ```sql
 INSERT INTO t_name (col1, col2)
