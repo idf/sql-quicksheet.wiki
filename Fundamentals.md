@@ -6,6 +6,11 @@
 mysql --defaults-file=~/.mycnf.cnf
 ```
 
+## See log files
+```
+ls -l `pgrep mysqld | sed 's@.*@/proc/&/fd/@'` | grep log
+```
+
 ## Config File Format
 `~/.<name>.cnf`
 ```
