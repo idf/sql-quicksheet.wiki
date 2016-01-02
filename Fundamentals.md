@@ -11,6 +11,11 @@ mysql --defaults-file=~/.mycnf.cnf
 ls -l `pgrep mysqld | sed 's@.*@/proc/&/fd/@'` | grep log
 ```
 
+Query logs
+```
+SHOW ENGINE INNODB STATUS;
+```
+
 ## Config File Format
 `~/.<name>.cnf`
 ```
